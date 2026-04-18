@@ -1,0 +1,12 @@
+# Dependency directories 
+node_modules/ 
+dist/ 
+.env 
+.env.local 
+.env.*.local 
+# IDE directories 
+.vscode/ 
+.idea/ 
+# OS generated files 
+Thumbs.db 
+Desktop.ini 
