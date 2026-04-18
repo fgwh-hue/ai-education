@@ -1,7 +1,7 @@
 # AI学习教育系统 - 小白项目说明文档
 
 ## 1️⃣ 关于项目
-
+项目地址：https://github.com/fgwh-hue/ai-education
 这是一个**AI学习教育系统**，简单来说就是一个专门用于学习的网站，它可以根据不同用户角色（学生、教师、管理员）提供不同的功能。
 
 **项目基于https://github.com/soybeanjs/soybean-admin项目进行扩展**：
@@ -405,4 +405,3 @@ pnpm dev
 
 这个AI学习教育系统是一个基于SoybeanAdmin开发的功能完整的Web应用，涵盖了现代前端开发的很多方面。希望这份文档能帮助你理解这个项目，祝你学习愉快！
 
-项目地址：https://github.com/fgwh-hue/AI-web
